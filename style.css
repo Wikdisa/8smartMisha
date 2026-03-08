@@ -1,0 +1,257 @@
+/* style.css - С 8 Марта! */
+
+/* Общие стили */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffd1dc 0%, #fff0f5 100%);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Шапка сайта */
+header {
+    margin-bottom: 40px;
+    animation: fadeInDown 1s ease;
+}
+
+h1 {
+    color: #d43f6b;
+    font-size: 4rem;
+    margin: 0;
+    text-shadow: 3px 3px 0 #ffe2eb, 5px 5px 0 rgba(210, 63, 107, 0.2);
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+header p {
+    color: #7c3f5a;
+    font-size: 1.5rem;
+    margin: 10px 0 0;
+    font-style: italic;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 10px 25px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+/* Галерея */
+.gallery-section {
+    margin: 30px 0;
+    animation: fadeIn 1.5s ease;
+}
+
+.gallery-section img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 30px 30px 30px 30px;
+    box-shadow: 0 20px 30px rgba(210, 63, 107, 0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 5px solid white;
+}
+
+.gallery-section img:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 30px 40px rgba(210, 63, 107, 0.4);
+}
+
+/* Карточка с поздравлением */
+.card-section {
+    margin: 20px 0 40px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 40px 40px 40px 0;
+    box-shadow: 0 15px 0 #d43f6b, 0 25px 30px rgba(0, 0, 0, 0.1);
+    border: 2px solid #ffb3c6;
+    transition: all 0.3s ease;
+    animation: fadeInUp 1s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 0 #d43f6b, 0 30px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+    color: #b83b5e;
+    font-size: 3rem;
+    margin: 0 0 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.card p {
+    color: #6b4e5e;
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: 400;
+    font-style: italic;
+    border-top: 2px dashed #ffb3c6;
+    padding-top: 15px;
+}
+
+/* Кнопка сюрприза */
+.surprise-btn {
+    background: #f8acc9;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    padding: 15px 40px;
+    border-radius: 60px;
+    cursor: pointer;
+    box-shadow: 0 8px 0 #b83b5e, 0 10px 20px rgba(184, 59, 94, 0.3);
+    transition: all 0.1s ease;
+    margin: 20px 0;
+    border: 2px solid white;
+    letter-spacing: 2px;
+}
+
+.surprise-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 11px 0 #b83b5e, 0 15px 25px rgba(184, 59, 94, 0.4);
+    background: #ffb6d1;
+}
+
+.surprise-btn:active {
+    transform: translateY(8px);
+    box-shadow: 0 0 0 #b83b5e, 0 10px 20px rgba(184, 59, 94, 0.2);
+}
+
+/* Сообщение-сюрприз */
+.surprise-message {
+    background: #fff5f7;
+    color: #d43f6b;
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding: 20px 40px;
+    border-radius: 100px 100px 100px 0;
+    border: 4px dashed #ff9eb5;
+    box-shadow: 0 15px 30px rgba(210, 63, 107, 0.2);
+    max-width: 500px;
+    margin: 20px auto;
+    animation: pulse 2s infinite;
+    line-height: 1.4;
+}
+
+/* Анимации */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.02);
+        background: #ffe4eb;
+        border-color: #ff809f;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Адаптация для мобильных */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 3rem;
+    }
+    
+    header p {
+        font-size: 1.2rem;
+    }
+    
+    .card h2 {
+        font-size: 2.5rem;
+    }
+    
+    .card p {
+        font-size: 1.5rem;
+    }
+    
+    .surprise-btn {
+        font-size: 1.4rem;
+        padding: 12px 25px;
+    }
+    
+    .surprise-message {
+        font-size: 1.8rem;
+        padding: 15px 25px;
+    }
+    
+    .gallery-section img {
+        max-width: 250px;
+    }
+}
+
+/* Украшения - цветочки (псевдоэлементы) */
+body::before, body::after {
+    content: "🌸";
+    font-size: 40px;
+    position: fixed;
+    opacity: 0.5;
+    animation: rotate 20s linear infinite;
+}
+
+body::before {
+    top: 20px;
+    left: 20px;
+    transform: rotate(-15deg);
+}
+
+body::after {
+    bottom: 20px;
+    right: 20px;
+    transform: rotate(15deg);
+    content: "🌷";
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
